@@ -1,5 +1,13 @@
 # Laravel Order Management
 
+<!-- FAZAL-VISUALS-START -->
+
+![Project overview](docs/portfolio-visuals/cover.png)
+
+![Conceptual architecture diagram](docs/portfolio-visuals/architecture.png)
+
+<!-- FAZAL-VISUALS-END -->
+
 **PHP 8.4 · Laravel 13 · MySQL 8.4**
 
 An AI-assisted independent portfolio project demonstrating transactional business logic for a small order-processing backend. It is a local operator CLI, not a public API or production storefront.
