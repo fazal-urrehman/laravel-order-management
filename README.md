@@ -1,5 +1,7 @@
 # Laravel Order Management
 
+[![CI](https://github.com/fazal-urrehman/laravel-order-management/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/fazal-urrehman/laravel-order-management/actions/workflows/tests.yml)
+
 <!-- FAZAL-VISUALS-START -->
 
 ![Project overview](docs/portfolio-visuals/cover.png)
