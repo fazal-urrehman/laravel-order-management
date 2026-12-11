@@ -1,0 +1,6 @@
+/.env
+/vendor/
+/.phpunit.result.cache
+/.phpunit.cache/
+/storage/logs/*.log
+/bootstrap/cache/*.php
